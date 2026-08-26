@@ -57,16 +57,25 @@
 -----
 # 📊 GitHub Stats ( • ̀ω•́ )✧:
 
+<!--
 ![](https://github-readme-stats.vercel.app/api?username=IngRamirezJezhuah&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=IngRamirezJezhuah&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 ![](https://github-readme-streak-stats.herokuapp.com/?user=IngRamirezJezhuah&theme=dark&hide_border=false)
 ![](https://github-contributor-stats.vercel.app/api?username=IngRamirezJezhuah&limit=5&theme=dark&combine_all_yearly_contributions=true)
+-->
+
+![](https://github.com/IngRamirezJezhuah/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
+![](https://github.com/IngRamirezJezhuah/github-stats/blob/generated/overview.svg#gh-light-mode-only)
+![](https://github.com/IngRamirezJezhuah/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
+![](https://github.com/IngRamirezJezhuah/github-stats/blob/generated/languages.svg#gh-light-mode-only)
+
+> [!NOTE] [Stats Created use `jstrieb/github-stats`.](https://github.com/jstrieb/github-stats)
 
 <div align="center">
   <div>
+  	<p>Grafica temporalmente en pausa</p>
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=IngRamirezJezhuah&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
   </div>
-
 </div>
 -----
 
@@ -107,7 +116,7 @@
 </p>
 
 # Buy me a coffe
-<p > Do you like buy me a coffe 𐔌՞ ܸ.ˬ.ܸ՞𐦯👉👈 </p>
+<p > Do you like buy me a coffe 𐔌՞ ܸ.ˬ.ܸ՞𐦯👉👈 and support my porjects </p>
 <div align="center">	
 <a href="https://buymeacoffee.com/djxs4n"><img width="120" height="120" alt="For coffee lovers" src="https://github.com/user-attachments/assets/b2d9bfd4-6f29-497e-bd1d-9b83fe96beef" /> 
 <p>˙𐃷˙ click me!</p>
@@ -115,20 +124,26 @@
 </div>
 
 
-## 🔭**ദ്ദി ˉ͈̀꒳ˉ͈́ )✧ I'm interested in** developing and designing for video games, creating programs, and playing with free and open-source software.
-- I'm also interested in web development (Facebook and Front-End), as well as native PC programs, such as GnuLinux development.
-
 My topics of interest in projects about ∘ ∘ ∘ ( °ヮ° ) technologies?
 
-- **Topics (٩>ᴗ<)و Machine Learning/3D Modeling/Graphics and Game Engine Development/Ethical Hacking/Networks and Security**
+## 🔭**ദ്ദി ˉ͈̀꒳ˉ͈́ )✧ I'm interested in** developing and designing for video games, creating programs, and playing with free and open-source software.
 
-- (っ'ヮ'c) I'm looking to collaborate individually or as a team on open-source projects ( ˶°ㅁ°) !!
+- I'm also interested in Development, as well as native PC programs, such as GnuLinux development, i like OpenSource Projects.
 
-- I would really like to create a Linux extension for anime-style customization. I'm also learning QML and Hyperland for Linux environments (٩>ᴗ<)و
+- **Topics (٩>ᴗ<)و** 
+	- Machine Learning
+  	- 3D Modeling
+  	- Graphics and Game Engine Development
+  	- Ethical Hacking
+  	- Networks and Security
 
--☆⌒(ゝ。∂)  Feel free to contact me at my email **ramirezalvaradodavidjezhuah@gmail.com**
+- **(っ'ヮ'c)** I'm looking to collaborate individually or as a team on open-source projects ( ˶°ㅁ°) !!
 
-- ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧ Feel free to say hello**👋(˶ˆᗜˆ˵)** on Discord: [pronoobdj](https://discordapp.com/users/957722095381540874) <- (˃ 𖥦 ˂) my username!
+- I  like to create a Linux extension for anime-style customization. I'm also learning Ricing from a Hyprland, the Linux environments (٩>ᴗ<)و
+
+- **☆⌒(ゝ。∂)**  Feel free to contact me at my email **ramirezalvaradodavidjezhuah@gmail.com**
+
+-  **ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧**  Feel free to say hello **👋(˶ˆᗜˆ˵)** on Discord: [pronoobdj](https://discordapp.com/users/957722095381540874) <- (˃ 𖥦 ˂) my username!
 
 - (っ'ヮ'c) I'm looking to collaborate on individual or general projects, willing to work remotely (˶°ㅁ°) !!
 - 📝 I regularly post draws on insta watch what im doing -> <a href="https://www.instagram.com/djxs4n/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="anii_akhil" height="30" width="40" /></a>
@@ -146,5 +161,5 @@ My topics of interest in projects about ∘ ∘ ∘ ( °ヮ° ) technologies?
 	<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
 </p>
 
-<h1  style="display: inline-block">Last Edited on: 26/may/2026</h1>
+<h1  style="display: inline-block">Last Edited on: 26/ago/2026</h1>
 
