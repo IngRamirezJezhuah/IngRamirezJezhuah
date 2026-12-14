@@ -70,13 +70,6 @@
 ![](https://github.com/IngRamirezJezhuah/github-stats/blob/generated/languages.svg#gh-light-mode-only)
 
 > [!NOTE] [Stats Created use `jstrieb/github-stats`.](https://github.com/jstrieb/github-stats)
-
-<div align="center">
-  <div>
-  	<p>Grafica temporalmente en pausa</p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=IngRamirezJezhuah&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
-  </div>
-</div>
 -----
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
@@ -94,7 +87,7 @@
 <h3 align="left">₊˚⊹☆𐔌՞꜆.  ̫.꜀՞𐦯 systems I use:⊹₊⋆(⊙ _ ⊙ )</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,kali,mint,arch,bsd,&perline=14" />
+    <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,redhat,tt,kali,mint,arch,bsd,&perline=14" />
   </a>
 </p>
 
@@ -104,14 +97,14 @@
  <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,c,cs,cpp,rust,lua,bash,haskell,htmx,html,css,java,js,php,nginx,django,mongodb,mysql,cassandra,sqlite,nodejs,npm,ts,react,express,docker,grafana,gradle,&perline=14" />
+    <img src="https://skillicons.dev/icons?i=rust,c,cs,cpp,--,java,py,lua,bash,--,haskell,qt,htmx,html,--,css,js,php,nginx,--,django,mongodb,mysql,cassandra,--,sqlite,nodejs,npm,ts,--,react,dotnet,express,dart,--,docker,grafana,gradle,&perline=14" />
   </a>
 </p>
 
 <h3 align="left">( ◡̀_◡́)ᕤ₊˚⊹☆ Programs who use :⊹₊⋆</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,vim,emacs,vscode,cmake,discord,postgres,figma,github,androidstudio,arduino,postman,unreal,godot,aws,linkedin,xd,docker&perline=14" />
+    <img src="https://skillicons.dev/icons?i=git,vim,emacs,vscode,cmake,discord,postgres,figma,github,androidstudio,arduino,postman,unreal,godot,blender,aws,linkedin,xd,docker&perline=14" />
   </a>
 </p>
 
@@ -130,7 +123,10 @@ My topics of interest in projects about ∘ ∘ ∘ ( °ヮ° ) technologies?
 
 - I'm also interested in Development, as well as native PC programs, such as GnuLinux development, i like OpenSource Projects.
 
-- **Topics (٩>ᴗ<)و** 
+- **Topics (٩>ᴗ<)و**
+	- Linux Ricing
+ 	- Grafical Shader implementation
+  	- Bionic Prostetics  
 	- Machine Learning
   	- 3D Modeling
   	- Graphics and Game Engine Development
@@ -146,7 +142,7 @@ My topics of interest in projects about ∘ ∘ ∘ ( °ヮ° ) technologies?
 -  **ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧**  Feel free to say hello **👋(˶ˆᗜˆ˵)** on Discord: [pronoobdj](https://discordapp.com/users/957722095381540874) <- (˃ 𖥦 ˂) my username!
 
 - (っ'ヮ'c) I'm looking to collaborate on individual or general projects, willing to work remotely (˶°ㅁ°) !!
-- 📝 I regularly post draws on insta watch what im doing -> <a href="https://www.instagram.com/djxs4n/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="anii_akhil" height="30" width="40" /></a>
+- 📝 I regularly post draws on insta watch what im doing -> <a href="https://www.instagram.com/djxs4n_4ever/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="anii_akhil" height="30" width="40" /></a>
 
 -----
 
@@ -161,5 +157,5 @@ My topics of interest in projects about ∘ ∘ ∘ ( °ヮ° ) technologies?
 	<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
 </p>
 
-<h1  style="display: inline-block">Last Edited on: 26/ago/2026</h1>
+<h1  style="display: inline-block">Last Edited on: 16/dic/2026</h1>
 
